@@ -1,0 +1,5 @@
+{
+    "url": "https://github.com/gavelcode/gavel-tools/releases/download/v0.6.0/gavel-tools-v0.6.0.tar.gz",
+    "strip_prefix": "gavel-tools-0.6.0/modules/rust_rs",
+    "integrity": "sha256-MZewfypKtCnEo2qZX4Sn8iI+i/ELbaitW8PXdDOLtJY="
+}
