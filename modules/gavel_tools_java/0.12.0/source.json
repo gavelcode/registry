@@ -1,0 +1,5 @@
+{
+    "url": "https://github.com/gavelcode/gavel-tools/releases/download/v0.12.0/gavel-tools-v0.12.0.tar.gz",
+    "strip_prefix": "gavel-tools-0.12.0/modules/java",
+    "integrity": "sha256-MHipDRbzXjw19FmDQWbE3IqCcUt/MIB/t64eEZUFEaw="
+}
